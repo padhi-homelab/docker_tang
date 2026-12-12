@@ -1,8 +1,8 @@
 FROM alpine:3.25.0 AS builder
 
 
-ARG JOSE_COMMIT_SHA=41176df01b679cbd577d2bfa99c211cce145e3d2
-ARG TANG_COMMIT_SHA=97cffa4e2b7e60c7f363571a2acdf596effac575
+ARG JOSE_COMMIT_SHA=ada56bcf8d03e1fafacf2351c78c31917d1db1dd
+ARG TANG_COMMIT_SHA=a50fcc7a759dbedec2755cdeddb5eea3e13c13c1
 
 
 RUN apk add --no-cache --update \
@@ -36,7 +36,7 @@ RUN git clone https://github.com/latchset/tang.git \
 
 
 
-FROM padhihomelab/alpine-base:3.24.4_0.19.0_0.3
+FROM padhihomelab/alpine-base:3.25.0_0.19.0_0.3
 
 
 COPY --from=builder \
