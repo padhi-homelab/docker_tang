@@ -1,4 +1,4 @@
-FROM alpine:3.25.0 AS builder
+FROM alpine:3.25.1 AS builder
 
 
 ARG JOSE_COMMIT_SHA=ada56bcf8d03e1fafacf2351c78c31917d1db1dd
